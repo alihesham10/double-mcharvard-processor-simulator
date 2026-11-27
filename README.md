@@ -12,8 +12,7 @@ The simulator reads an assembly program from a text file, encodes instructions i
 | Course | Computer Systems Architecture (CSEN 601) |
 | Semester | Spring 2026 |
 | Package | Package 4 – Double McHarvard with Cheese Circular Shifts |
-| Team Number | TODO |
-| Team Name | TODO |
+
 
 ## Architecture Overview
 
