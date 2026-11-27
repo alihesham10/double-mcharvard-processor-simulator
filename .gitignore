@@ -1,0 +1,27 @@
+
+# Compiled executables
+*.exe
+*.out
+*.o
+*.obj
+
+# Debugging files
+*.pdb
+*.ilk
+*.dSYM/
+
+# IDE and editor files
+.vscode/
+.idea/
+*.suo
+*.user
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Temporary files
+*.tmp
+*.bak
+*.log
